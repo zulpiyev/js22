@@ -1,0 +1,977 @@
+:root {
+    --light: white;
+    --dark: dark;
+}
+
+.dark {
+    --dark: white;
+    --light: black;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: arial;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+
+.nav {
+    background-color: var(--light);
+    padding: 40px 0;
+    box-shadow: 0.5px 0.5px rgb(205, 205, 205);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid gainsboro;
+}
+
+.nav__info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 210px;
+}
+
+.nav__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav__logo {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: var(--dark);
+}
+
+.span1 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: red;
+
+}
+
+input,
+button {
+    outline: none;
+    border: none;
+    background: unset;
+}
+
+.nav__link {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    text-align: center;
+    color: var(--dark);
+}
+
+.header__section {
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--light);
+
+}
+
+.header__section__info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.header__info__left-logo {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 124%;
+    text-transform: capitalize;
+    width: 440px;
+    color: var(--dark);
+    font-family: arial;
+}
+
+.span2 {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 124%;
+    text-transform: capitalize;
+    color: red;
+}
+
+.header__info__left-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+    max-width: 493px;
+    margin: 40px 0;
+}
+
+.header__info__left-link {
+    color: var(--dark);
+    width: 150px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    background-color: orange;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.header-logos {
+    background-color: orangered;
+}
+
+.main {
+    background-color: var(--light);
+    padding: 70px 0;
+    border-top: 2px solid gainsboro;
+}
+
+.main__section__info__top__right {
+    display: flex;
+    align-items: start;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main__section__info__top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main__section__info__top__right-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+}
+
+.main__section__info__top__right-h2 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    color: var(--dark);
+    width: 496px;
+}
+
+.span3 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    color: red;
+}
+
+.main__section__info__top__right-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+}
+
+.main__section__info__top__right-link {
+    width: 150px;
+    height: 50px;
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    color: var(--dark);
+}
+
+.main__section__info__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    gap: 30px;
+    margin-bottom: 70px;
+}
+
+.main__section__info__bottom__card-text {
+    color: var(--dark);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    text-align: center;
+    width: 206px;
+}
+
+.header__section__logos {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    right: 0;
+    gap: 5px;
+}
+
+.main__section__info__bottom__card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gainsboro;
+}
+
+.main__section__info__bottom__card-text {
+    margin-top: 20px;
+    color: var(--dark);
+}
+
+.project__section {
+    padding: 100px 0;
+    border-top: 3px solid gainsboro;
+    border-bottom: 2px solid gainsboro;
+}
+
+.project__info__texts {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project__info__cards-left-card {}
+
+.project__section__info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project__info__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project__info__cards-right {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.project__info__cards-left-card {
+    margin: 23px 0;
+}
+
+
+.project-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+}
+
+.project-h2 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    width: 487px;
+    color: var(--dark);
+}
+
+.project-text {
+    font-weight: 400;
+    line-height: 151%;
+    color: var(--dark);
+    width: 569px;
+    margin-bottom: 20px;
+}
+
+.span4 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    color: red;
+}
+
+.project-link {
+    width: 150px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: orange;
+    border-radius: 10px;
+    color: var(--dark);
+    justify-content: center;
+    font-size: 18px;
+}
+
+.project__info__cards-right-card {
+    padding: 20px;
+    border: 2px solid gainsboro;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project__info__cards-left-card {
+    padding: 20px;
+    border: 2px solid gainsboro;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project__info__cards-right-h3,
+.project__info__cards-left-card-h3 {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 124%;
+    text-transform: capitalize;
+    color: var(--dark);
+}
+
+.project__info__cards-right-text,
+.project__info__cards-left-card-text {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    color: var(--dark);
+}
+
+.people__card1 {
+    background-image: url(./image/Image\ \(2\).png);
+    width: 270px;
+    height: 250px;
+    display: flex;
+    border-top: 1px solid gainsboro;
+    border-left: 1px solid gainsboro;
+    border-right: 1px solid gainsboro;
+
+
+    align-items: end;
+    justify-content: center;
+    gap: 5px;
+    flex-direction: column;
+}
+
+.people__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 70px;
+}
+
+.people-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.people__section {
+    padding: 50px 0;
+    border-bottom: 2px solid gainsboro;
+}
+
+.people-logo {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    width: 466px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    color: var(--dark);
+}
+
+.span5 {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: red;
+}
+
+.people-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--light);
+    padding-bottom: 15px;
+    border: 1px solid gainsboro;
+
+}
+
+.people-card1-h3 {
+    text-align: center;
+    margin: 10px 0;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    color: var(--dark);
+}
+
+.poeple-card1-text {
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+}
+
+.people-card-card {
+    background-color: var(--light);
+    padding: 2px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid gainsboro;
+    border-left: 1px solid gainsboro;
+    border-right: 1px solid gainsboro;
+}
+
+.work__imgs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.img-imgs {
+    transform: translateY(-100px);
+}
+
+.work__imgs img {
+    border: 2px solid rgb(0, 68, 255);
+    border-radius: 10px;
+}
+
+.work__section {
+    padding: 100px 0 50px;
+    border-bottom: 2px solid gainsboro;
+}
+
+.work-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    text-align: center;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.work-logo {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: var(--dark);
+    width: 649px;
+    margin: 0 auto;
+}
+
+.span6 {
+    color: red;
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+}
+
+.work__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0 50px;
+}
+
+.work__link:hover {
+    color: orange;
+}
+
+.work__link {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    color: var(--dark);
+    transition: 0.5s;
+}
+
+.chat__section {
+    padding: 40px 0;
+    background-color: var(--light);
+    border-bottom: 2px solid gainsboro;
+}
+
+.chat__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 60px 0 30px;
+}
+
+.chat-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    text-align: center;
+    color: var(--dark);
+    margin: 0 auto;
+}
+
+.chat-logo {
+    width: 460px;
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: var(--dark);
+    margin: 0 auto;
+}
+
+
+.span7 {
+    color: red;
+}
+
+.chat__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 50px;
+    position: relative;
+
+}
+
+.chat__card1 {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 510px;
+    height: 250px;
+    background: rgba(255, 83, 0, 1);
+    padding: 5px;
+}
+
+.chat__card1-img {
+    position: absolute;
+    top: 10px;
+    transform: translateX(-50px);
+}
+
+.chat__card1-logo {
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 124%;
+    text-align: center;
+    color: white;
+    margin-left: 65px;
+
+}
+
+.chat__card1-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    text-align: center;
+    color: white;
+    margin-left: 65px;
+}
+
+.chat__card1-text {
+    width: 370px;
+    color: white;
+    margin: 0 auto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+}
+
+.blog__section {
+    padding: 40px 0;
+    border-bottom: 2px solid gainsboro;
+}
+
+.blog__card1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid gainsboro;
+    padding: 20px;
+    border-radius: 10px;
+    width: 570px;
+    height: 294px;
+}
+
+.blog__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.blog__texts {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.blog__texts__bottom {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.blog-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    text-align: center;
+    margin: 0 auto;
+    color: var(--dark);
+    margin: 20px 0;
+}
+
+.blog-logo {
+    width: 542px;
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: var(--dark);
+    margin: 0 auto;
+}
+
+.span8 {
+    color: red;
+}
+
+.blog__texts-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: orange;
+}
+
+.blog__texts-h3 {
+    width: 300px;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 124%;
+    color: var(--dark);
+}
+
+.texts__bottom-texts-h4 {
+    color: var(--dark);
+}
+
+.texts__bottom-texts-h3 {
+    color: var(--dark);
+}
+
+.contact__section {
+    padding: 50px 0;
+    border-bottom: 2px solid gainsboro;
+}
+
+.contact__cards__top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.contact__top1 {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    border: 2px solid gainsboro;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.top1-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-h4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    color: var(--dark);
+    margin: 0 auto;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.contact-h3 {
+    width: 367px;
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    margin: 0 auto;
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+.span9 {
+    color: red;
+}
+
+.top1-top-texts-h4 {
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 124%;
+    color: orange;
+}
+
+.top1-top-texts-h3 {
+    font-weight: 600;
+    font-size: 31.25px;
+    line-height: 124%;
+    color: var(--dark);
+}
+
+.top1-top-text1 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    color: var(--dark);
+}
+
+.span10 {
+    color: red;
+}
+
+textarea {
+    resize: none;
+    width: 373px;
+    height: 163px;
+    color: var(--dark);
+    background-color: var(--light);
+    border: 1px solid gainsboro;
+    outline: none;
+    padding: 10px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.massage__card {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.massage {
+    display: flex;
+    padding: 100px 0 10px;
+    background-color: var(--light);
+}
+
+.massage__link {}
+
+.massage__logo {
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 31.25px;
+    line-height: 124%;
+}
+
+.name__inp {
+    width: 330;
+    height: 60;
+    background-color: var(--light);
+    color: var(--dark);
+    border: 1px solid gainsboro;
+    padding: 10px;
+}
+
+
+.massage__link {
+    width: 190px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 124%;
+    color: white;
+    background-color: orange;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map {
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+
+}
+
+.map__order {
+    border-bottom: 2px solid gainsboro;
+    background-color: var(--light);
+}
+
+.footer__info__logo {
+    font-weight: 600;
+    font-size: 39.06px;
+    line-height: 124%;
+    text-align: center;
+    color: white;
+}
+
+.span11 {
+    color: red;
+}
+
+.footer__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 151%;
+    width: 6263px;
+}
+
+.footer {
+    background-color: rgb(77, 75, 75);
+    padding: 60px 0 100px;
+    position: relative;
+}
+
+.footer__nav__info {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 50px;
+}
+.footer__info{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+.footer__list{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer__text{
+    width: 300px;
+    color: white;
+}
+.footer__bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 100px;
+    background-color: orange;
+    padding: 20px;
+    width: 100%;
+    position: absolute;
+    color: white;
+    bottom: 0;  
+    left: 0;
+
+
+}
+.footer__imgs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: orange;
+    border-radius: 5px;
+}
+.footer__link{
+    color: white;
+}
+.footer-inp{
+    border: 1px solid gainsboro;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+.footer-btn{
+     border: 1px solid gainsboro;
+    padding: 6px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: orange;
+}
+.footer__inps{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inps{
+    display: flex;
+}
